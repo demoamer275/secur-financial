@@ -13,19 +13,19 @@ import { initializeCustomEvents } from './custom-events.js';
 
 // Adobe Target - start
 
-window.targetGlobalSettings = {
-  bodyHidingEnabled: false,
-};
+//window.targetGlobalSettings = {
+//  bodyHidingEnabled: false,
+//};
 
-function loadAT() {
-  function targetPageParams() {
-    return {
-      "at_property": "549d426b-0bcc-be60-ce27-b9923bfcad4f"
-    };
-  }
-    loadScript(window.hlx.codeBasePath+'/scripts/at-lsig.js');
-  
-}
+//function loadAT() {
+//  function targetPageParams() {
+//    return {
+//      "at_property": "549d426b-0bcc-be60-ce27-b9923bfcad4f"
+//    };
+//  }
+//    loadScript(window.hlx.codeBasePath+'/scripts/at-lsig.js');
+//  
+//}
 // Adobe Target - end
 
 
