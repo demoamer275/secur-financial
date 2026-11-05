@@ -114,14 +114,14 @@ function initializeCustomEventsWhenLaunchReady(timeoutMs = 1000) {
   };
 
   document.addEventListener('launchReady', initOnce, { once: true });
-  window.setTimeout(initOnce, timeoutMs);
+  window.setTimeout(initOnce, timeoutMs);``
 }
 
 initializeCustomEventsWhenLaunchReady();
 
 if (!window.location.hostname.includes('localhost')) {
   embedCustomLibraries();
-  if (window.parent && !(window.parent.location.pathname.indexOf('/canvas/') > -1)) {
-    loadAT();
-  }
+//  if (window.parent && !(window.parent.location.pathname.indexOf('/canvas/') > -1)) {
+//    loadAT();
+//  }
 }
